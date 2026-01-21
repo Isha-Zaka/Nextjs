@@ -6,8 +6,9 @@ export default function Home() {
     <main className={styles.main}>
      Hello from nextjs home page
      <Link href="/about"> about</Link>
-     <Link href="/about/aboutCollege"> about College</Link>
+     <Link href="/about/aboutcollege"> about College</Link>
      <Link href="/login"> Login</Link>
+     <Link href="/study"> Study</Link>
     </main>
   )
 }
